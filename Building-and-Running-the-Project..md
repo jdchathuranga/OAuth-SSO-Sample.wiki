@@ -9,8 +9,9 @@ If anyone interested to install pods yourself, just run `pod install` from the p
 
 The two targets are in the project named as People HR and Carpooling. There are two ViewControllers associated with each target.
 
-AuthViewController.swift - Carpooling target
-AuthViewController2.swift - People HR target
+`AuthViewController.swift` - Carpooling target.
+
+`AuthViewController2.swift` - People HR target.
 Both of above files are identical except the client information used for Open Auth.
 
 # Configuring the Server
