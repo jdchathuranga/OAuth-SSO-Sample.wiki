@@ -12,7 +12,8 @@ The two targets are in the project named as People HR and Carpooling. There are 
 `AuthViewController.swift` - Carpooling target.
 
 `AuthViewController2.swift` - People HR target.
-Both of above files are identical except the client information used for Open Auth.
+
+Both of above files are identical except the client configurations used for Open Auth.
 
 # Configuring the Server
 
