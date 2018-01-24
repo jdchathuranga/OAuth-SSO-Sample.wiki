@@ -42,7 +42,7 @@ Then you need to go to,
 
 # Setting up the OAuth Application.
 
-Login to the WSO2 Identity Server 5.4.0, Now you need to add new Service Provider and configure OAuth, for that follow these steps.
+Login to the WSO2 Identity Server 5.4.0 with Admin account, Now you need to add new Service Provider and configure OAuth, for that follow these steps.
 1. Add New Service Provider. (**Main > Service Providers > + Button**).
 2. Under added Service Provider, Expand **Inbound Authentication Configuration** and then go to **OAuth/OpenID Connect Configuration** and Click **Configure**
 3. Enter your callback URL. This has to be unique for your application. It is better to follow reverse domain notation for this callback url.
